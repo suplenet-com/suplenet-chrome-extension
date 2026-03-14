@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Suplenet — Calculadora de Suplementos",
+  "short_name": "Suplenet Calc",
+  "description": "Calcula la dosis exacta de suplementos según tu peso, género y objetivos. Información basada en evidencia científica.",
+  "version": "1.0.0",
+  "author": "Suplenet.com",
+  "homepage_url": "https://suplenet.com",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Calculadora de Suplementos — Suplenet",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "permissions": ["storage"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

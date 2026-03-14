@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de Suplementos — Suplenet</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <div class="card">
+
+    <header class="header">
+      <a href="https://suplenet.com" target="_blank" class="logo">
+        <img src="icons/logo.svg" alt="Suplenet">
+      </a>
+      <span class="header-pill">Calculadora</span>
+    </header>
+
+    <div class="body">
+
+      <div>
+        <p class="step-label">Tus datos</p>
+        <div class="form-grid">
+          <div class="form-group">
+            <label class="form-label" for="weight">Peso</label>
+            <div class="input-wrap">
+              <input class="input" type="number" id="weight" placeholder="70" min="30" max="250">
+              <span class="input-unit">kg</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="gender">Género</label>
+            <select class="input" id="gender">
+              <option value="male">Masculino</option>
+              <option value="female">Femenino</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label class="form-label" for="goal">Objetivo</label>
+            <select class="input" id="goal">
+              <option value="muscle">Ganar músculo / Fuerza</option>
+              <option value="loss">Perder grasa / Definición</option>
+              <option value="health">Salud general / Bienestar</option>
+              <option value="endurance">Resistencia / Cardio</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div>
+        <p class="step-label">Suplemento</p>
+        <div class="supp-grid" id="suppGrid"></div>
+      </div>
+
+      <div class="error-msg" id="errorMsg">
+        Ingresa tu peso y selecciona un suplemento.
+      </div>
+
+      <button class="calc-btn" id="calcBtn">
+        <svg viewBox="0 0 16 16" fill="none">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Calcular dosis
+      </button>
+
+      <div id="resultArea"></div>
+
+    </div>
+
+    <footer class="footer">
+      <span class="footer-note">Basado en evidencia científica</span>
+      <a href="https://suplenet.com" target="_blank" class="footer-link">suplenet.com ↗</a>
+    </footer>
+
+  </div><!-- /.card -->
+
+  <script src="supplements.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Icon" xmlns="http://www.w3.org/2000/svg" width="500" height="89.8" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 500 89.8">
+  <!-- Generator: Adobe Illustrator 29.2.1, SVG Export Plug-In . SVG Version: 2.1.0 Build 116)  -->
+  <defs>
+    <style>
+      .st0 {
+        mask: url(#mask-1);
+      }
+
+      .st1 {
+        fill: url(#Degradado_sin_nombre_112);
+      }
+
+      .st1, .st2, .st3, .st4, .st5, .st6, .st7, .st8, .st9, .st10 {
+        fill-rule: evenodd;
+      }
+
+      .st2 {
+        fill: url(#Degradado_sin_nombre_138);
+      }
+
+      .st3 {
+        fill: #4b0301;
+      }
+
+      .st11 {
+        mask: url(#mask);
+      }
+
+      .st12 {
+        fill: url(#linear-gradient1);
+      }
+
+      .st4 {
+        fill: url(#Degradado_sin_nombre_61);
+      }
+
+      .st13 {
+        mask: url(#mask-2);
+      }
+
+      .st5 {
+        fill: #021b8d;
+      }
+
+      .st6 {
+        fill: url(#Degradado_sin_nombre_130);
+      }
+
+      .st7 {
+        fill: url(#Degradado_sin_nombre_164);
+      }
+
+      .st8 {
+        fill: url(#Degradado_sin_nombre_186);
+      }
+
+      .st9 {
+        fill: url(#Degradado_sin_nombre_146);
+      }
+
+      .st14 {
+        fill: url(#linear-gradient);
+      }
+
+      .st10 {
+        fill: url(#Degradado_sin_nombre_182);
+      }
+    </style>
+    <linearGradient id="Degradado_sin_nombre_112" data-name="Degradado sin nombre 112" x1="109.1" y1="57.2" x2="-10.6" y2="77.2" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#007b5f"/>
+      <stop offset="1" stop-color="#005a44"/>
+    </linearGradient>
+    <linearGradient id="Degradado_sin_nombre_130" data-name="Degradado sin nombre 130" x1="5.5" y1="106.4" x2="119.7" y2="7.7" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7740b2"/>
+      <stop offset="1" stop-color="#9c63da"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient" x1="-128.5" y1="313.3" x2="-51.5" y2="201.1" gradientTransform="translate(115.4 -141.1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="mask" x="32.6" y="26.9" width="75.7" height="47.1" maskUnits="userSpaceOnUse">
+      <rect class="st14" x="32.6" y="26.9" width="75.7" height="47.1"/>
+    </mask>
+    <mask id="mask-1" x="32.6" y="26.9" width="75.7" height="47.1" maskUnits="userSpaceOnUse">
+      <rect class="st14" x="32.6" y="26.9" width="75.7" height="47.1"/>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_182" data-name="Degradado sin nombre 182" x1="22.6" y1="42.2" x2="155.1" y2="24.2" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4b1f6f"/>
+      <stop offset="1" stop-color="#7038a8"/>
+    </linearGradient>
+    <linearGradient id="Degradado_sin_nombre_61" data-name="Degradado sin nombre 61" x1="42.9" y1="97.2" x2="131.7" y2="3.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#007b5f"/>
+      <stop offset="1" stop-color="#00a478"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient1" x1="62.7" y1="134.2" x2="-95.2" y2="219.6" gradientTransform="translate(167.7 -171.3)" xlink:href="#linear-gradient"/>
+    <mask id="mask-2" x="89.7" y="26.9" width="18.6" height="14.1" maskUnits="userSpaceOnUse">
+      <rect class="st12" x="89.7" y="26.9" width="18.6" height="14.1"/>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_164" data-name="Degradado sin nombre 164" x1="15.8" y1="55.7" x2="47.7" y2="37.1" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7038a8"/>
+      <stop offset="1" stop-color="#8a4ec6"/>
+    </linearGradient>
+    <linearGradient id="Degradado_sin_nombre_146" data-name="Degradado sin nombre 146" x1="-1" y1="57" x2="14.3" y2="46.1" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#005a44"/>
+      <stop offset="1" stop-color="#00856e"/>
+    </linearGradient>
+    <linearGradient id="Degradado_sin_nombre_138" data-name="Degradado sin nombre 138" x1="74.7" y1="25.7" x2="116.6" y2="2" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#007b5f"/>
+      <stop offset="1" stop-color="#00a57d"/>
+    </linearGradient>
+    <linearGradient id="Degradado_sin_nombre_186" data-name="Degradado sin nombre 186" x1="107.1" y1="58.2" x2="130.5" y2="49.1" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4b1f6f"/>
+      <stop offset="1" stop-color="#7038a8"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <path class="st1" d="M85.2,48c-.1.2-.3.5-.4.7.1-.2.3-.5.4-.7h0c-3.3,5.2-7.3,9.4-13.2,11.4C48.8,66.9,4.8,43.1,0,89.8c10.7-20.6,26.8-19.1,43.7-15.9h0c1.9.3,3.7.7,5.6,1.1,5,1,10.1,1.9,15,2.3,21.8-10,30.4-30.6,30.4-30.6h-8.7c-.3.4-.5.8-.8,1.2Z"/>
+    <path class="st6" d="M60.1,25.4c-31.3,11.5-11.9,58-50.3,60.2,41.9,9.4,35.3-36.3,58.9-44.1,23.2-7.6,67.2,16.2,72-30.5-18.7,35.9-53.9,4.5-80.7,14.4Z"/>
+    <g class="st11">
+      <path class="st5" d="M32.6,72.3c3.6.3,7.3.9,11.1,1.7,2.8-4.1,5.1-8.7,7.5-13.2-4.5-.3-9.2-.7-13.8-.8-1.3,4.4-2.7,8.7-4.8,12.4Z"/>
+    </g>
+    <g class="st0">
+      <path class="st5" d="M94.6,30.9c-.1.2-.2.4-.3.6-1.6,2.8-3.1,5.7-4.6,8.6,4.5.3,9.2.7,13.8.8.8-2.7,1.7-5.4,2.7-7.9.6-1.6,1.3-3.1,2.1-4.5-3.6-.3-7.3-.9-11.1-1.7-.9,1.3-1.7,2.7-2.5,4Z"/>
+    </g>
+    <path class="st10" d="M97.2,26.9h0c-24.5-3.2-32.4,9.1-41.6,26h0c3.3-5.2,7.3-9.4,13.2-11.4,23.2-7.6,67.2,16.2,72-30.5-10.7,20.6-26.8,19.1-43.7,15.9Z"/>
+    <path class="st4" d="M94.6,30.9c-.1.2-.2.4-.3.6-2.5,4.4-4.7,9.1-7.2,13.5-.6,1-1.2,2-1.8,3-8.4,15.4-15.7,27-35.7,26.5-1.9,0-3.8-.2-5.9-.5,1.9.3,3.7.7,5.6,1.1,10.8,2.1,21.7,4,31.5.4,14.1-5.2,17.9-17.5,21.3-29.6,1.2-4.4,2.4-8.8,4.1-12.8,3.8-9.5,10-16.9,24.8-17.8-21-4.7-29.8,4.4-36.4,15.7Z"/>
+    <g class="st13">
+      <path class="st3" d="M94.6,30.9c-.1.2-.2.4-.3.6-1.6,2.8-3.1,5.7-4.6,8.6,4.5.3,9.2.7,13.8.8.8-2.7,1.7-5.4,2.7-7.9.6-1.6,1.3-3.1,2.1-4.5-3.6-.3-7.3-.9-11.1-1.7-.9,1.3-1.7,2.7-2.5,4Z"/>
+    </g>
+    <path class="st7" d="M27,43.9c-2.9,0-5.3,2.4-5.3,5.3s2.4,5.3,5.3,5.3,5.3-2.4,5.3-5.3-2.4-5.3-5.3-5.3Z"/>
+    <path class="st9" d="M9.1,46.6c-1.7,0-3.2,1.4-3.2,3.2s1.4,3.2,3.2,3.2,3.2-1.4,3.2-3.2-1.4-3.2-3.2-3.2Z"/>
+    <path class="st2" d="M114.6,0c-1.7,0-3.2,1.4-3.2,3.2s1.4,3.2,3.2,3.2,3.2-1.4,3.2-3.2-1.4-3.2-3.2-3.2Z"/>
+    <path class="st8" d="M126.1,47c-2.1,0-3.8,1.7-3.8,3.8s1.7,3.8,3.8,3.8,3.8-1.7,3.8-3.8-1.7-3.8-3.8-3.8Z"/>
+  </g>
+  <g>
+    <path d="M163.9,73.6c-3.1-.9-5.6-2.1-7.5-3.5l3.3-7.3c1.8,1.3,3.9,2.4,6.4,3.2,2.5.8,5,1.2,7.4,1.2s4.8-.4,6.1-1.2c1.3-.8,2-1.9,2-3.3s-.4-1.8-1.2-2.5c-.8-.7-1.8-1.2-3-1.6-1.2-.4-2.9-.8-4.9-1.3-3.2-.8-5.8-1.5-7.9-2.3-2-.8-3.8-2-5.2-3.7-1.5-1.7-2.2-3.9-2.2-6.7s.7-4.6,2-6.6,3.3-3.5,6-4.7c2.7-1.2,5.9-1.7,9.8-1.7s5.3.3,7.9,1c2.6.6,4.8,1.6,6.7,2.8l-3,7.4c-3.9-2.2-7.8-3.3-11.6-3.3s-4.7.4-6,1.3c-1.3.9-2,2-2,3.5s.8,2.5,2.2,3.2c1.5.7,3.8,1.4,6.9,2.1,3.2.8,5.8,1.5,7.9,2.3,2,.8,3.8,2,5.2,3.6,1.5,1.6,2.2,3.9,2.2,6.7s-.7,4.6-2,6.6c-1.3,2-3.4,3.6-6,4.7s-5.9,1.7-9.8,1.7-6.5-.5-9.6-1.4Z"/>
+    <path d="M202.7,70c-3.3-3.3-5-8.1-5-14.2v-23.5h9.7v23.2c0,7.5,3.1,11.3,9.4,11.3s5.4-.9,7-2.7c1.6-1.8,2.4-4.7,2.4-8.5v-23.2h9.6v23.5c0,6.2-1.7,10.9-5,14.2-3.3,3.3-8,5-14,5s-10.7-1.7-14-5Z"/>
+    <path d="M273.2,34.1c2.7,1.2,4.8,3,6.3,5.3,1.5,2.3,2.2,5,2.2,8.1s-.7,5.8-2.2,8.1c-1.5,2.3-3.6,4.1-6.3,5.3-2.7,1.2-6,1.8-9.7,1.8h-8.5v11.6h-9.7v-42h18.2c3.7,0,6.9.6,9.7,1.9ZM269.6,52.9c1.5-1.3,2.3-3,2.3-5.4s-.8-4.2-2.3-5.4c-1.5-1.3-3.7-1.9-6.7-1.9h-7.9v14.6h7.9c2.9,0,5.1-.6,6.7-1.9Z"/>
+    <path d="M288.7,32.3h9.7v34.1h21.1v7.9h-30.8v-42Z"/>
+    <path d="M357.4,66.5v7.8h-32.5v-42h31.7v7.8h-22.1v9.1h19.5v7.6h-19.5v9.7h22.9Z"/>
+    <path d="M403.7,32.3v42h-8l-20.9-25.5v25.5h-9.6v-42h8l20.9,25.5v-25.5h9.6Z"/>
+    <path d="M446.2,66.5v7.8h-32.5v-42h31.7v7.8h-22.1v9.1h19.5v7.6h-19.5v9.7h22.9Z"/>
+    <path d="M462.6,40.2h-13.4v-7.9h36.6v7.9h-13.4v34.1h-9.7v-34.1Z"/>
+  </g>
+  <path d="M500,36.8c0,2.8-2.2,5-5,5s-4.9-2.2-4.9-4.9,2.1-4.9,5-4.9,4.9,2.1,4.9,4.9ZM499.2,36.8c0-2.4-1.7-4.1-4.1-4.1s-4.2,1.8-4.2,4.2,1.8,4.2,4.1,4.2,4.1-1.8,4.1-4.2ZM496.5,37.7l1.2,1.9h-1.2l-1.1-1.7h-1.2v1.7h-1.2v-5.5h2.3c1.5,0,2.3.8,2.3,1.9s-.4,1.4-1.1,1.7ZM495.2,37c.8,0,1.2-.4,1.2-1s-.4-1-1.2-1h-1v1.9h1Z"/>
+</svg>
